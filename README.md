@@ -1,1 +1,1 @@
-# Gen-AI-Project-6---First-few-steps-of-RAG
+# Gen-AI-Project-8
